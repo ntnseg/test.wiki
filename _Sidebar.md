@@ -1,1 +1,7 @@
-*[テスト]
+* [[Home]] [:pencil:](https://github.com/ntnseg/test/wiki/Home/_edit)
+* [[Reading]] [:pencil:](https://github.com/ntnseg/test/wiki/Reading/_edit)
+* [[Piled Books]] [:pencil:](https://github.com/ntnseg/test/wiki/Piled-Books/_edit)
+* [[Event Reports]] [:pencil:](https://github.com/ntnseg/test/wiki/Event-Reports/_edit)
+* [[Tips]] [:pencil:](https://github.com/ntnseg/test/wiki/Tips/_edit)
+* [[Problems]] [:pencil:](https://github.com/ntnseg/test/wiki/Problems/_edit)
+* [[Impression of GitHub Wiki]] [:pencil:](https://github.com/ntnseg/test/wiki/Impression-of-GitHub-Wiki/_edit)
